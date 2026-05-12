@@ -1,0 +1,298 @@
+{
+  "pair1": {
+    "antonym1": {"es": "abierto", "en": "open", "fr": "ouvert", "de": "offen", "it": "aperto", "pt": "aberto"},
+    "antonym2": {"es": "cerrado", "en": "closed", "fr": "fermé", "de": "geschlossen", "it": "chiuso", "pt": "fechado"}
+  },
+  "pair2": {
+    "antonym1": {"es": "abrir", "en": "open", "fr": "ouvrir", "de": "öffnen", "it": "aprire", "pt": "abrir"},
+    "antonym2": {"es": "cerrar", "en": "close", "fr": "fermer", "de": "schließen", "it": "chiudere", "pt": "fechar"}
+  },
+  "pair3": {
+    "antonym1": {"es": "aceptar", "en": "accept", "fr": "accepter", "de": "akzeptieren", "it": "accettare", "pt": "aceitar"},
+    "antonym2": {"es": "rechazar", "en": "reject", "fr": "refuser", "de": "ablehnen", "it": "rifiutare", "pt": "rejeitar"}
+  },
+  "pair4": {
+    "antonym1": {"es": "adelante", "en": "forward", "fr": "en avant", "de": "vorwärts", "it": "avanti", "pt": "frente"},
+    "antonym2": {"es": "atrás", "en": "backward", "fr": "en arrière", "de": "rückwärts", "it": "indietro", "pt": "atrás"}
+  },
+  "pair5": {
+    "antonym1": {"es": "alto", "en": "tall", "fr": "grand", "de": "groß", "it": "alto", "pt": "alto"},
+    "antonym2": {"es": "bajo", "en": "short", "fr": "petit", "de": "klein", "it": "basso", "pt": "baixo"}
+  },
+  "pair6": {
+    "antonym1": {"es": "amable", "en": "kind", "fr": "gentil", "de": "freundlich", "it": "gentile", "pt": "gentil"},
+    "antonym2": {"es": "grosero", "en": "rude", "fr": "grossier", "de": "unhöflich", "it": "scortese", "pt": "grosseiro"}
+  },
+  "pair7": {
+    "antonym1": {"es": "amar", "en": "love", "fr": "aimer", "de": "lieben", "it": "amare", "pt": "amar"},
+    "antonym2": {"es": "odiar", "en": "hate", "fr": "détester", "de": "hassen", "it": "odiare", "pt": "odiar"}
+  },
+  "pair8": {
+    "antonym1": {"es": "amigo", "en": "friend", "fr": "ami", "de": "Freund", "it": "amico", "pt": "amigo"},
+    "antonym2": {"es": "enemigo", "en": "enemy", "fr": "ennemi", "de": "Feind", "it": "nemico", "pt": "inimigo"}
+  },
+  "pair9": {
+    "antonym1": {"es": "antes", "en": "before", "fr": "avant", "de": "vor", "it": "prima", "pt": "antes"},
+    "antonym2": {"es": "después", "en": "after", "fr": "après", "de": "nach", "it": "dopo", "pt": "depois"}
+  },
+  "pair10": {
+    "antonym1": {"es": "arriba", "en": "up", "fr": "haut", "de": "oben", "it": "su", "pt": "cima"},
+    "antonym2": {"es": "abajo", "en": "down", "fr": "bas", "de": "unten", "it": "giù", "pt": "baixo"}
+  },
+  "pair11": {
+    "antonym1": {"es": "aumentar", "en": "increase", "fr": "augmenter", "de": "erhöhen", "it": "aumentare", "pt": "aumentar"},
+    "antonym2": {"es": "disminuir", "en": "decrease", "fr": "diminuer", "de": "verringern", "it": "diminuire", "pt": "diminuir"}
+  },
+  "pair12": {
+    "antonym1": {"es": "bonito", "en": "beautiful", "fr": "beau", "de": "schön", "it": "bello", "pt": "bonito"},
+    "antonym2": {"es": "feo", "en": "ugly", "fr": "laid", "de": "hässlich", "it": "brutto", "pt": "feio"}
+  },
+  "pair13": {
+    "antonym1": {"es": "bueno", "en": "good", "fr": "bon", "de": "gut", "it": "buono", "pt": "bom"},
+    "antonym2": {"es": "malo", "en": "bad", "fr": "mauvais", "de": "schlecht", "it": "cattivo", "pt": "mau"}
+  },
+  "pair14": {
+    "antonym1": {"es": "caro", "en": "expensive", "fr": "cher", "de": "teuer", "it": "caro", "pt": "caro"},
+    "antonym2": {"es": "barato", "en": "cheap", "fr": "bon marché", "de": "billig", "it": "economico", "pt": "barato"}
+  },
+  "pair15": {
+    "antonym1": {"es": "cerca", "en": "near", "fr": "près", "de": "nah", "it": "vicino", "pt": "perto"},
+    "antonym2": {"es": "lejos", "en": "far", "fr": "loin", "de": "fern", "it": "lontano", "pt": "longe"}
+  },
+  "pair16": {
+    "antonym1": {"es": "claro", "en": "light", "fr": "clair", "de": "hell", "it": "chiaro", "pt": "claro"},
+    "antonym2": {"es": "oscuro", "en": "dark", "fr": "sombre", "de": "dunkel", "it": "scuro", "pt": "escuro"}
+  },
+  "pair17": {
+    "antonym1": {"es": "correcto", "en": "correct", "fr": "correct", "de": "richtig", "it": "corretto", "pt": "correto"},
+    "antonym2": {"es": "incorrecto", "en": "incorrect", "fr": "incorrect", "de": "falsch", "it": "errato", "pt": "incorreto"}
+  },
+  "pair18": {
+    "antonym1": {"es": "cómodo", "en": "comfortable", "fr": "confortable", "de": "bequem", "it": "comodo", "pt": "confortável"},
+    "antonym2": {"es": "incómodo", "en": "uncomfortable", "fr": "inconfortable", "de": "unbequem", "it": "scomodo", "pt": "desconfortável"}
+  },
+  "pair19": {
+    "antonym1": {"es": "comprar", "en": "buy", "fr": "acheter", "de": "kaufen", "it": "comprare", "pt": "comprar"},
+    "antonym2": {"es": "vender", "en": "sell", "fr": "vendre", "de": "verkaufen", "it": "vendere", "pt": "vender"}
+  },
+  "pair20": {
+    "antonym1": {"es": "corto", "en": "short", "fr": "court", "de": "kurz", "it": "corto", "pt": "curto"},
+    "antonym2": {"es": "largo", "en": "long", "fr": "long", "de": "lang", "it": "lungo", "pt": "longo"}
+  },
+  "pair21": {
+    "antonym1": {"es": "construir", "en": "build", "fr": "construire", "de": "bauen", "it": "costruire", "pt": "construir"},
+    "antonym2": {"es": "demoler", "en": "demolish", "fr": "démolir", "de": "abreißen", "it": "demolire", "pt": "demolir"}
+  },
+  "pair22": {
+    "antonym1": {"es": "crear", "en": "create", "fr": "créer", "de": "erschaffen", "it": "creare", "pt": "criar"},
+    "antonym2": {"es": "destruir", "en": "destroy", "fr": "détruire", "de": "zerstören", "it": "distruggere", "pt": "destruir"}
+  },
+  "pair23": {
+    "antonym1": {"es": "dar", "en": "give", "fr": "donner", "de": "geben", "it": "dare", "pt": "dar"},
+    "antonym2": {"es": "recibir", "en": "receive", "fr": "recevoir", "de": "erhalten", "it": "ricevere", "pt": "receber"}
+  },
+  "pair24": {
+    "antonym1": {"es": "delicioso", "en": "delicious", "fr": "délicieux", "de": "köstlich", "it": "delizioso", "pt": "delicioso"},
+    "antonym2": {"es": "asqueroso", "en": "disgusting", "fr": "dégoûtant", "de": "ekelhaft", "it": "disgustoso", "pt": "nojento"}
+  },
+  "pair25": {
+    "antonym1": {"es": "día", "en": "day", "fr": "jour", "de": "Tag", "it": "giorno", "pt": "dia"},
+    "antonym2": {"es": "noche", "en": "night", "fr": "nuit", "de": "Nacht", "it": "notte", "pt": "noite"}
+  },
+  "pair26": {
+    "antonym1": {"es": "dentro", "en": "inside", "fr": "dedans", "de": "innen", "it": "dentro", "pt": "dentro"},
+    "antonym2": {"es": "fuera", "en": "outside", "fr": "dehors", "de": "außen", "it": "fuori", "pt": "fora"}
+  },
+  "pair27": {
+    "antonym1": {"es": "difícil", "en": "difficult", "fr": "difficile", "de": "schwierig", "it": "difficile", "pt": "difícil"},
+    "antonym2": {"es": "fácil", "en": "easy", "fr": "facile", "de": "einfach", "it": "facile", "pt": "fácil"}
+  },
+  "pair28": {
+    "antonym1": {"es": "duro", "en": "hard", "fr": "dur", "de": "hart", "it": "duro", "pt": "duro"},
+    "antonym2": {"es": "blando", "en": "soft", "fr": "mou", "de": "weich", "it": "morbido", "pt": "macio"}
+  },
+  "pair29": {
+    "antonym1": {"es": "empezar", "en": "start", "fr": "commencer", "de": "beginnen", "it": "iniziare", "pt": "começar"},
+    "antonym2": {"es": "terminar", "en": "finish", "fr": "finir", "de": "beenden", "it": "finire", "pt": "terminar"}
+  },
+  "pair30": {
+    "antonym1": {"es": "empujar", "en": "push", "fr": "pousser", "de": "drücken", "it": "spingere", "pt": "empurrar"},
+    "antonym2": {"es": "jalar", "en": "pull", "fr": "tirer", "de": "ziehen", "it": "tirare", "pt": "puxar"}
+  },
+  "pair31": {
+    "antonym1": {"es": "encender", "en": "turn on", "fr": "allumer", "de": "einschalten", "it": "accendere", "pt": "ligar"},
+    "antonym2": {"es": "apagar", "en": "turn off", "fr": "éteindre", "de": "ausschalten", "it": "spegnere", "pt": "desligar"}
+  },
+  "pair32": {
+    "antonym1": {"es": "encima", "en": "above", "fr": "au-dessus", "de": "über", "it": "sopra", "pt": "acima"},
+    "antonym2": {"es": "debajo", "en": "below", "fr": "en dessous", "de": "unter", "it": "sotto", "pt": "abaixo"}
+  },
+  "pair33": {
+    "antonym1": {"es": "entrada", "en": "entry", "fr": "entrée", "de": "Eingang", "it": "entrata", "pt": "entrada"},
+    "antonym2": {"es": "salida", "en": "exit", "fr": "sortie", "de": "Ausgang", "it": "uscita", "pt": "saída"}
+  },
+  "pair34": {
+    "antonym1": {"es": "entrar", "en": "enter", "fr": "entrer", "de": "eintreten", "it": "entrare", "pt": "entrar"},
+    "antonym2": {"es": "salir", "en": "exit", "fr": "sortir", "de": "ausgehen", "it": "uscire", "pt": "sair"}
+  },
+  "pair35": {
+    "antonym1": {"es": "éxito", "en": "success", "fr": "succès", "de": "Erfolg", "it": "successo", "pt": "sucesso"},
+    "antonym2": {"es": "fracaso", "en": "failure", "fr": "échec", "de": "Misserfolg", "it": "fallimento", "pt": "fracasso"}
+},
+  "pair36": {
+    "antonym1": {"es": "feliz", "en": "happy", "fr": "heureux", "de": "glücklich", "it": "felice", "pt": "feliz"},
+    "antonym2": {"es": "triste", "en": "sad", "fr": "triste", "de": "traurig", "it": "triste", "pt": "triste"}
+  },
+  "pair73": {
+    "antonym1": {"es": "formal", "en": "formal", "fr": "formel", "de": "formell", "it": "formale", "pt": "formal"},
+    "antonym2": {"es": "informal", "en": "informal", "fr": "informel", "de": "informell", "it": "informale", "pt": "informal"}
+  },
+  "pair37": {
+    "antonym1": {"es": "fresco", "en": "fresh", "fr": "frais", "de": "frisch", "it": "fresco", "pt": "fresco"},
+    "antonym2": {"es": "podrido", "en": "rotten", "fr": "pourri", "de": "verfault", "it": "marcio", "pt": "podre"}
+  },
+  "pair38": {
+    "antonym1": {"es": "fuerte", "en": "strong", "fr": "fort", "de": "stark", "it": "forte", "pt": "forte"},
+    "antonym2": {"es": "débil", "en": "weak", "fr": "faible", "de": "schwach", "it": "debole", "pt": "fraco"}
+  },
+  "pair39": {
+    "antonym1": {"es": "ganar", "en": "win", "fr": "gagner", "de": "gewinnen", "it": "vincere", "pt": "ganhar"},
+    "antonym2": {"es": "perder", "en": "lose", "fr": "perdre", "de": "verlieren", "it": "perdere", "pt": "perder"}
+  },
+  "pair40": {
+    "antonym1": {"es": "ganar dinero", "en": "earn", "fr": "gagner", "de": "verdienen", "it": "guadagnare", "pt": "ganhar"},
+    "antonym2": {"es": "gastar", "en": "spend", "fr": "dépenser", "de": "ausgeben", "it": "spendere", "pt": "gastar"}
+  },
+  "pair41": {
+    "antonym1": {"es": "grande", "en": "big", "fr": "grand", "de": "groß", "it": "grande", "pt": "grande"},
+    "antonym2": {"es": "pequeño", "en": "small", "fr": "petit", "de": "klein", "it": "piccolo", "pt": "pequeno"}
+  },
+  "pair42": {
+    "antonym1": {"es": "igual", "en": "equal", "fr": "égal", "de": "gleich", "it": "uguale", "pt": "igual"},
+    "antonym2": {"es": "diferente", "en": "different", "fr": "différent", "de": "anders", "it": "diverso", "pt": "diferente"}
+  },
+  "pair43": {
+    "antonym1": {"es": "incluir", "en": "include", "fr": "inclure", "de": "einschließen", "it": "includere", "pt": "incluir"},
+    "antonym2": {"es": "excluir", "en": "exclude", "fr": "exclure", "de": "ausschließen", "it": "escludere", "pt": "excluir"}
+  },
+  "pair44": {
+    "antonym1": {"es": "inicio", "en": "beginning", "fr": "début", "de": "Anfang", "it": "inizio", "pt": "início"},
+    "antonym2": {"es": "fin", "en": "end", "fr": "fin", "de": "Ende", "it": "fine", "pt": "fim"}
+  },
+  "pair45": {
+    "antonym1": {"es": "izquierda", "en": "left", "fr": "gauche", "de": "links", "it": "sinistra", "pt": "esquerda"},
+    "antonym2": {"es": "derecha", "en": "right", "fr": "droite", "de": "rechts", "it": "destra", "pt": "direita"}
+  },
+  "pair46": {
+    "antonym1": {"es": "limpio", "en": "clean", "fr": "propre", "de": "sauber", "it": "pulito", "pt": "limpo"},
+    "antonym2": {"es": "sucio", "en": "dirty", "fr": "sale", "de": "schmutzig", "it": "sporco", "pt": "sujo"}
+  },
+  "pair47": {
+    "antonym1": {"es": "llegar", "en": "arrive", "fr": "arriver", "de": "ankommen", "it": "arrivare", "pt": "chegar"},
+    "antonym2": {"es": "partir", "en": "depart", "fr": "partir", "de": "abfahren", "it": "partire", "pt": "partir"}
+  },
+  "pair48": {
+    "antonym1": {"es": "llenar", "en": "fill", "fr": "remplir", "de": "füllen", "it": "riempire", "pt": "encher"},
+    "antonym2": {"es": "vaciar", "en": "empty", "fr": "vider", "de": "leeren", "it": "svuotare", "pt": "esvaziar"}
+  },
+  "pair49": {
+    "antonym1": {"es": "lleno", "en": "full", "fr": "plein", "de": "voll", "it": "pieno", "pt": "cheio"},
+    "antonym2": {"es": "vacío", "en": "empty", "fr": "vide", "de": "leer", "it": "vuoto", "pt": "vazio"}
+  },
+  "pair50": {
+    "antonym1": {"es": "luz", "en": "light", "fr": "lumière", "de": "Licht", "it": "luce", "pt": "luz"},
+    "antonym2": {"es": "oscuridad", "en": "darkness", "fr": "obscurité", "de": "Dunkelheit", "it": "oscurità", "pt": "escuridão"}
+  },
+  "pair51": {
+    "antonym1": {"es": "mucho", "en": "many", "fr": "beaucoup", "de": "viel", "it": "molto", "pt": "muito"},
+    "antonym2": {"es": "poco", "en": "few", "fr": "peu", "de": "wenig", "it": "poco", "pt": "pouco"}
+  },
+  "pair52": {
+    "antonym1": {"es": "negar", "en": "deny", "fr": "nier", "de": "verweigern", "it": "negare", "pt": "negar"},
+    "antonym2": {"es": "afirmar", "en": "affirm", "fr": "affirmer", "de": "bestätigen", "it": "affermare", "pt": "afirmar"}
+  },
+  "pair53": {
+    "antonym1": {"es": "nuevo", "en": "new", "fr": "nouveau", "de": "neu", "it": "nuovo", "pt": "novo"},
+    "antonym2": {"es": "viejo", "en": "old", "fr": "vieux", "de": "alt", "it": "vecchio", "pt": "velho"}
+  },
+  "pair54": {
+    "antonym1": {"es": "ordenado", "en": "tidy", "fr": "ordonné", "de": "ordentlich", "it": "ordinato", "pt": "organizado"},
+    "antonym2": {"es": "desordenado", "en": "messy", "fr": "désordonné", "de": "unordentlich", "it": "disordinato", "pt": "bagunçado"}
+  },
+  "pair55": {
+    "antonym1": {"es": "paz", "en": "peace", "fr": "paix", "de": "Frieden", "it": "pace", "pt": "paz"},
+    "antonym2": {"es": "guerra", "en": "war", "fr": "guerre", "de": "Krieg", "it": "guerra", "pt": "guerra"}
+  },
+  "pair56": {
+    "antonym1": {"es": "permitir", "en": "allow", "fr": "permettre", "de": "erlauben", "it": "permettere", "pt": "permitir"},
+    "antonym2": {"es": "prohibir", "en": "forbid", "fr": "interdire", "de": "verbieten", "it": "proibire", "pt": "proibir"}
+  },
+  "pair57": {
+    "antonym1": {"es": "posible", "en": "possible", "fr": "possible", "de": "möglich", "it": "possibile", "pt": "possível"},
+    "antonym2": {"es": "imposible", "en": "impossible", "fr": "impossible", "de": "unmöglich", "it": "impossibile", "pt": "impossível"}
+  },
+  "pair58": {
+    "antonym1": {"es": "presente", "en": "present", "fr": "présent", "de": "anwesend", "it": "presente", "pt": "presente"},
+    "antonym2": {"es": "ausente", "en": "absent", "fr": "absent", "de": "abwesend", "it": "assente", "pt": "ausente"}
+  },
+  "pair59": {
+    "antonym1": {"es": "rápido", "en": "fast", "fr": "rapide", "de": "schnell", "it": "veloce", "pt": "rápido"},
+    "antonym2": {"es": "lento", "en": "slow", "fr": "lent", "de": "langsam", "it": "lento", "pt": "lento"}
+  },
+  "pair60": {
+    "antonym1": {"es": "recordar", "en": "remember", "fr": "se souvenir", "de": "erinnern", "it": "ricordare", "pt": "lembrar"},
+    "antonym2": {"es": "olvidar", "en": "forget", "fr": "oublier", "de": "vergessen", "it": "dimenticare", "pt": "esquecer"}
+  },
+  "pair61": {
+    "antonym1": {"es": "reír", "en": "laugh", "fr": "rire", "de": "lachen", "it": "ridere", "pt": "rir"},
+    "antonym2": {"es": "llorar", "en": "cry", "fr": "pleurer", "de": "weinen", "it": "piangere", "pt": "chorar"}
+  },
+  "pair62": {
+    "antonym1": {"es": "rico", "en": "rich", "fr": "riche", "de": "reich", "it": "ricco", "pt": "rico"},
+    "antonym2": {"es": "pobre", "en": "poor", "fr": "pauvre", "de": "arm", "it": "povero", "pt": "pobre"}
+  },
+  "pair63": {
+    "antonym1": {"es": "ruido", "en": "noise", "fr": "bruit", "de": "Lärm", "it": "rumore", "pt": "ruído"},
+    "antonym2": {"es": "silencio", "en": "silence", "fr": "silence", "de": "Stille", "it": "silenzio", "pt": "silêncio"}
+  },
+  "pair64": {
+    "antonym1": {"es": "seguro", "en": "safe", "fr": "sûr", "de": "sicher", "it": "sicuro", "pt": "seguro"},
+    "antonym2": {"es": "peligroso", "en": "dangerous", "fr": "dangereux", "de": "gefährlich", "it": "pericoloso", "pt": "perigoso"}
+  },
+  "pair65": {
+    "antonym1": {"es": "siempre", "en": "always", "fr": "toujours", "de": "immer", "it": "sempre", "pt": "sempre"},
+    "antonym2": {"es": "nunca", "en": "never", "fr": "jamais", "de": "nie", "it": "mai", "pt": "nunca"}
+  },
+  "pair66": {
+    "antonym1": {"es": "subida", "en": "rise", "fr": "hausse", "de": "Anstieg", "it": "salita", "pt": "subida"},
+    "antonym2": {"es": "caída", "en": "fall", "fr": "chute", "de": "Fall", "it": "caduta", "pt": "queda"}
+  },
+  "pair67": {
+    "antonym1": {"es": "todo", "en": "all", "fr": "tout", "de": "alles", "it": "tutto", "pt": "tudo"},
+    "antonym2": {"es": "nada", "en": "nothing", "fr": "rien", "de": "nichts", "it": "niente", "pt": "nada"}
+  },
+  "pair68": {
+    "antonym1": {"es": "unir", "en": "join", "fr": "joindre", "de": "verbinden", "it": "unire", "pt": "unir"},
+    "antonym2": {"es": "separar", "en": "separate", "fr": "séparer", "de": "trennen", "it": "separare", "pt": "separar"}
+  },
+  "pair74": {
+    "antonym1": {"es": "útil", "en": "useful", "fr": "utile", "de": "nützlich", "it": "utile", "pt": "útil"},
+    "antonym2": {"es": "inútil", "en": "useless", "fr": "inutile", "de": "nutzlos", "it": "inutile", "pt": "inútil"}
+  },
+  "pair69": {
+    "antonym1": {"es": "verdad", "en": "truth", "fr": "vérité", "de": "Wahrheit", "it": "verità", "pt": "verdade"},
+    "antonym2": {"es": "mentira", "en": "lie", "fr": "mensonge", "de": "Lüge", "it": "bugia", "pt": "mentira"}
+  },
+  "pair70": {
+    "antonym1": {"es": "victoria", "en": "victory", "fr": "victoire", "de": "Sieg", "it": "vittoria", "pt": "vitória"},
+    "antonym2": {"es": "derrota", "en": "defeat", "fr": "défaite", "de": "Niederlage", "it": "sconfitta", "pt": "derrota"}
+  },
+  "pair71": {
+    "antonym1": {"es": "vivir", "en": "live", "fr": "vivre", "de": "leben", "it": "vivere", "pt": "viver"},
+    "antonym2": {"es": "morir", "en": "die", "fr": "mourir", "de": "sterben", "it": "morire", "pt": "morrer"}
+  },
+  "pair72": {
+    "antonym1": {"es": "vivo", "en": "alive", "fr": "vivant", "de": "lebendig", "it": "vivo", "pt": "vivo"},
+    "antonym2": {"es": "muerto", "en": "dead", "fr": "mort", "de": "tot", "it": "morto", "pt": "morto"}
+  }
+}
